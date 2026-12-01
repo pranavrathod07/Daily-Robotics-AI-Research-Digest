@@ -38,3 +38,23 @@
 - **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2611.39843v1)
 
 ---
+
+
+### 🤖 Robotics & AI Digest - Updated at 01:12 AM IST (2026-12-02)
+
+#### 1. SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection
+- **Published Date:** 2026-11-30
+- **Summary:** Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. ...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2611.41910v1)
+
+#### 2. RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement
+- **Published Date:** 2026-11-30
+- **Summary:** Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. W...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2611.41908v1)
+
+#### 3. When and Why Muon Wins: A Complexity-Theoretic Separation from SGD
+- **Published Date:** 2026-11-30
+- **Summary:** Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive....
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2611.41906v1)
+
+---
