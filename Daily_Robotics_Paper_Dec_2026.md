@@ -78,3 +78,23 @@
 - **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.02447v1)
 
 ---
+
+
+### 🤖 Robotics & AI Digest - Updated at 04:03 PM IST (2026-12-03)
+
+#### 1. EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments
+- **Published Date:** 2026-12-02
+- **Summary:** Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We i...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.04362v1)
+
+#### 2. EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying
+- **Published Date:** 2026-12-02
+- **Summary:** Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.04361v1)
+
+#### 3. SomaWAM: Learning How the Body Meets the World
+- **Published Date:** 2026-12-02
+- **Summary:** Humanoid loco-manipulation requires understanding whole-body motion and physical interactions with the environment. Recent World Action Models (WAMs) have shown promise in this domain by jointly predi...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.04358v1)
+
+---
