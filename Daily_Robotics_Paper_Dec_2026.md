@@ -58,3 +58,23 @@
 - **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2611.41906v1)
 
 ---
+
+
+### 🤖 Robotics & AI Digest - Updated at 06:21 AM IST (2026-12-03)
+
+#### 1. Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents
+- **Published Date:** 2026-12-01
+- **Summary:** Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures aft...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.02456v1)
+
+#### 2. WASD: Writing Agents Steer Dreams
+- **Published Date:** 2026-12-01
+- **Summary:** General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution st...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.02446v1)
+
+#### 3. SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents
+- **Published Date:** 2026-12-01
+- **Summary:** Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.02447v1)
+
+---
