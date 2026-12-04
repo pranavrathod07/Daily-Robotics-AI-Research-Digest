@@ -118,3 +118,23 @@
 - **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.04358v1)
 
 ---
+
+
+### 🤖 Robotics & AI Digest - Updated at 08:56 AM IST (2026-12-04)
+
+#### 1. MarketingSynth: Grounding and Calibrating Synthetic Audiences for Marketing Research
+- **Published Date:** 2026-12-03
+- **Summary:** Synthetic audiences built on large language models (LLMs) can complement human research in marketing, yet it remains unclear what kinds of human data and how much are needed for faithful simulation. W...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.05544v1)
+
+#### 2. Mathematical AI-Feedback Map: Making Expert Diagnostic Reasoning Visible in Engineering Mathematics Assessment
+- **Published Date:** 2026-12-03
+- **Summary:** This study introduces Mathematical AI-Feedback Maps, instructor-architected diagnostic flowcharts in which the points of logical divergence are predefined by the instructor and rendered for individual...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.05542v1)
+
+#### 3. Implementation Variability Makes Sepsis-3 an Inconsistent Measuring Model for Early AI Prediction on Clinical Data
+- **Published Date:** 2026-12-03
+- **Summary:** Electronic health records (EHRs) have enabled AI-assisted early disease prediction. Most approaches apply consensus definitions to future clinical values and train models to predict the resulting labe...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.05538v1)
+
+---
