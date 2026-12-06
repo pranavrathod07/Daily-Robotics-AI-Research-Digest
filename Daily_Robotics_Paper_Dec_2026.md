@@ -278,3 +278,23 @@
 - **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.06316v1)
 
 ---
+
+
+### 🤖 Robotics & AI Digest - Updated at 03:30 AM IST (2026-12-07)
+
+#### 1. Agentic Geometric Perception
+- **Published Date:** 2026-12-03
+- **Summary:** AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.06322v1)
+
+#### 2. LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration
+- **Published Date:** 2026-12-03
+- **Summary:** Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably acro...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.06318v1)
+
+#### 3. LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers
+- **Published Date:** 2026-12-03
+- **Summary:** End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whet...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.06316v1)
+
+---
