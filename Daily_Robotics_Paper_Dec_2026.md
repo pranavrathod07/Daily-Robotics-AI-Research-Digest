@@ -298,3 +298,23 @@
 - **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.06316v1)
 
 ---
+
+
+### 🤖 Robotics & AI Digest - Updated at 05:23 PM IST (2026-12-07)
+
+#### 1. AOPSI: Assisted On-Policy Self-Improvement for World Action Models
+- **Published Date:** 2026-12-04
+- **Summary:** Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.07980v1)
+
+#### 2. A Simple World Action Model
+- **Published Date:** 2026-12-04
+- **Summary:** World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs o...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.07966v1)
+
+#### 3. PANAME: An Open-Source Library for Evaluating the Privacy of AI Models
+- **Published Date:** 2026-12-04
+- **Summary:** We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, suppor...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.07943v1)
+
+---
