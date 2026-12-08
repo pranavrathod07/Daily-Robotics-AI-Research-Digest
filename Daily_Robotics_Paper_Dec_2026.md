@@ -338,3 +338,23 @@
 - **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.07943v1)
 
 ---
+
+
+### 🤖 Robotics & AI Digest - Updated at 09:12 AM IST (2026-12-08)
+
+#### 1. Goal-Directed Monocular Navigation for a Micro-Aerial Vehicle in Unknown Indoor Clutter
+- **Published Date:** 2026-12-05
+- **Summary:** Micro aerial vehicles (MAVs) are well suited to indoor inspection because they are small and agile. In GPS- denied indoor spaces, size, weight, and power limits make a single forward RGB camera an app...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.09237v1)
+
+#### 2. Swim-out-of-Sim: Precise and Robust Underwater Manipulation with Sim-to-Real Controller
+- **Published Date:** 2026-12-05
+- **Summary:** Precise manipulation with a free-floating underwater vehicle needs a policy that decides where the end-effector should go and a controller that moves the vehicle there against currents and drag; prior...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.09232v1)
+
+#### 3. An EHR foundation model for clinical decision-making in intensive care
+- **Published Date:** 2026-12-05
+- **Summary:** Foundation models pretrained on large-scale electronic health records (EHRs) can leverage patients' medical histories to support a wide range of clinical decisions. However, many existing EHR foundati...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.09222v1)
+
+---
