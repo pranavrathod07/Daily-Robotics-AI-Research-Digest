@@ -378,3 +378,23 @@
 - **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.11711v1)
 
 ---
+
+
+### 🤖 Robotics & AI Digest - Updated at 02:15 AM IST (2026-12-09)
+
+#### 1. EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders
+- **Published Date:** 2026-12-07
+- **Summary:** Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this ...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.11716v1)
+
+#### 2. PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction
+- **Published Date:** 2026-12-07
+- **Summary:** On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward met...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.11717v1)
+
+#### 3. Action Decision Models for Computer Use
+- **Published Date:** 2026-12-07
+- **Summary:** Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and a...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.11711v1)
+
+---
