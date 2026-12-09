@@ -418,3 +418,23 @@
 - **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.11711v1)
 
 ---
+
+
+### 🤖 Robotics & AI Digest - Updated at 08:44 PM IST (2026-12-09)
+
+#### 1. AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent
+- **Published Date:** 2026-12-08
+- **Summary:** We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, ...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.13684v1)
+
+#### 2. Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation
+- **Published Date:** 2026-12-08
+- **Summary:** Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.13678v1)
+
+#### 3. OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents
+- **Published Date:** 2026-12-08
+- **Summary:** As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.13675v1)
+
+---
