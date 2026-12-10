@@ -458,3 +458,23 @@
 - **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.13675v1)
 
 ---
+
+
+### 🤖 Robotics & AI Digest - Updated at 10:40 AM IST (2026-12-10)
+
+#### 1. Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers
+- **Published Date:** 2026-12-09
+- **Summary:** Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Dis...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.15491v1)
+
+#### 2. On the science of autonomous research and discovery I
+- **Published Date:** 2026-12-09
+- **Summary:** We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance o...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.15488v1)
+
+#### 3. AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim
+- **Published Date:** 2026-12-09
+- **Summary:** Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These a...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.15487v1)
+
+---
