@@ -558,3 +558,23 @@
 - **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.17334v1)
 
 ---
+
+
+### 🤖 Robotics & AI Digest - Updated at 07:18 AM IST (2026-12-12)
+
+#### 1. MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search
+- **Published Date:** 2026-12-10
+- **Summary:** Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow mul...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.17347v1)
+
+#### 2. Agentic Video Motion Editing with Point Tracks
+- **Published Date:** 2026-12-10
+- **Summary:** Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.17336v1)
+
+#### 3. Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations
+- **Published Date:** 2026-12-10
+- **Summary:** For dexterous hands, kinematic demonstrations from motion-capture gloves and DexUMI-style exoskeletons are easier and faster to collect than demonstrations collected via robot teleoperation, but they ...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.17334v1)
+
+---
