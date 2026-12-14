@@ -718,3 +718,23 @@
 - **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.19032v1)
 
 ---
+
+
+### 🤖 Robotics & AI Digest - Updated at 11:19 PM IST (2026-12-14)
+
+#### 1. SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images
+- **Published Date:** 2026-12-11
+- **Summary:** Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineer...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.19037v1)
+
+#### 2. PLAMI: Efficient Robot Agents for Long-Horizon Manipulation
+- **Published Date:** 2026-12-11
+- **Summary:** Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adap...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.19034v1)
+
+#### 3. Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation
+- **Published Date:** 2026-12-11
+- **Summary:** Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. Yet visual instruction following does not directly ...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.19032v1)
+
+---
