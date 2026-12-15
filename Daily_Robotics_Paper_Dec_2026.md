@@ -738,3 +738,23 @@
 - **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.19032v1)
 
 ---
+
+
+### 🤖 Robotics & AI Digest - Updated at 11:01 AM IST (2026-12-15)
+
+#### 1. AstraForge: Continual Learning Capability Evolution by Efficient Weight Space Programming
+- **Published Date:** 2026-12-14
+- **Summary:** Weight-space programming enables large language models (LLMs) to write the weights of neural control policies directly from task specifications. However, one-shot synthesis leaves open how to refine a...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.21586v1)
+
+#### 2. How Many Human Approvals Can an LLM Guardrail Save? A Case Study on Production Agent Logs
+- **Published Date:** 2026-12-14
+- **Summary:** Agent platforms hold tool calls for human approval, and LLM guardrails could cut this load by letting low-risk calls run unreviewed. We measure how many approvals such guardrails save on 1,540 approva...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.21585v1)
+
+#### 3. Semantic Representations Across Imagery Conditions in EEG Decoding
+- **Published Date:** 2026-12-14
+- **Summary:** Semantic decoding from electroencephalogram often assumes a fixed internal expression for each target, although the same communicative intent arises under different imagery conditions. We propose a mu...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.21583v1)
+
+---
