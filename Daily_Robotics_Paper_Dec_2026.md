@@ -778,3 +778,23 @@
 - **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.22954v1)
 
 ---
+
+
+### 🤖 Robotics & AI Digest - Updated at 03:27 AM IST (2026-12-16)
+
+#### 1. SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning
+- **Published Date:** 2026-12-14
+- **Summary:** General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid con...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.22962v1)
+
+#### 2. AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots
+- **Published Date:** 2026-12-14
+- **Summary:** Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-act...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.22959v1)
+
+#### 3. Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs
+- **Published Date:** 2026-12-14
+- **Summary:** Dual-system robot architectures pair a slow planner (System 2) that knows what to manipulate and where it is with a fast vision-language-action (VLA) policy (System 1) that knows how. VLAs fine-tuned ...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.22954v1)
+
+---
