@@ -858,3 +858,23 @@
 - **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.25135v1)
 
 ---
+
+
+### 🤖 Robotics & AI Digest - Updated at 12:34 AM IST (2026-12-17)
+
+#### 1. ReSight: Agentic Tracking for Referring Video Object Segmentation
+- **Published Date:** 2026-12-15
+- **Summary:** Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and i...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.25148v1)
+
+#### 2. PokeBot: Physics-Ready Digital Twins from a Phone and a Poke
+- **Published Date:** 2026-12-15
+- **Summary:** Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.25144v1)
+
+#### 3. The Case for Machine Cognition
+- **Published Date:** 2026-12-15
+- **Summary:** Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on the...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.25135v1)
+
+---
