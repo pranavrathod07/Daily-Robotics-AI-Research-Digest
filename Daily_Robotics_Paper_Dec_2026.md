@@ -798,3 +798,23 @@
 - **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.22954v1)
 
 ---
+
+
+### 🤖 Robotics & AI Digest - Updated at 09:22 AM IST (2026-12-16)
+
+#### 1. ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree
+- **Published Date:** 2026-12-15
+- **Summary:** Recent agentic manipulation systems pair pretrained robot policies with vision-language models (VLMs) for high-level planning and failure recovery. However, even with accurate planning, execution rema...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.24235v1)
+
+#### 2. Harf: Bridging the Rendering Gap for Arabic Text in Text-to-Image Diffusion Models
+- **Published Date:** 2026-12-15
+- **Summary:** Text rendering in text-to-image diffusion models has advanced substantially. However, existing open-source models struggle with under-represented scripts such as Arabic, even when their text encoders ...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.24234v1)
+
+#### 3. AISS: An Ontology for Aircraft Turnaround Operations and Event Confirmation
+- **Published Date:** 2026-12-15
+- **Summary:** During aircraft turnaround, airport partners need to know which operations can proceed, which resources they require, and what evidence confirms that their prerequisites have been met. We present the ...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.24231v1)
+
+---
