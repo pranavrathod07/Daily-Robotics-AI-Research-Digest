@@ -918,3 +918,23 @@
 - **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.27227v1)
 
 ---
+
+
+### 🤖 Robotics & AI Digest - Updated at 08:47 PM IST (2026-12-17)
+
+#### 1. Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis
+- **Published Date:** 2026-12-16
+- **Summary:** The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean ...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.27231v1)
+
+#### 2. Cardea: Learning How Much Robot Policies Should Rely on Imagination
+- **Published Date:** 2026-12-16
+- **Summary:** Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.27229v1)
+
+#### 3. Sampling a Language Model by Perturbing Its Weights
+- **Published Date:** 2026-12-16
+- **Summary:** Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.27227v1)
+
+---
