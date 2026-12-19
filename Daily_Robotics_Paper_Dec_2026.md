@@ -1018,3 +1018,23 @@
 - **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.29437v1)
 
 ---
+
+
+### 🤖 Robotics & AI Digest - Updated at 01:48 PM IST (2026-12-19)
+
+#### 1. Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring
+- **Published Date:** 2026-12-17
+- **Summary:** Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error ...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.29444v1)
+
+#### 2. MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning
+- **Published Date:** 2026-12-17
+- **Summary:** Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training. Existing approaches typically rely on a single camera view, li...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.29441v1)
+
+#### 3. Joint Discrete Diffusion
+- **Published Date:** 2026-12-17
+- **Summary:** Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tra...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.29437v1)
+
+---
