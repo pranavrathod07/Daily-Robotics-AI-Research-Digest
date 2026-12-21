@@ -1138,3 +1138,23 @@
 - **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.29437v1)
 
 ---
+
+
+### 🤖 Robotics & AI Digest - Updated at 02:53 PM IST (2026-12-21)
+
+#### 1. Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis
+- **Published Date:** 2026-12-18
+- **Summary:** Learning humanoid loco-manipulation often relies on task-specific motion references and imitation-based training. Collecting or generating these references is costly, and generalizing to diverse start...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.31359v1)
+
+#### 2. AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning
+- **Published Date:** 2026-12-18
+- **Summary:** While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open ques...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.31345v1)
+
+#### 3. SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions
+- **Published Date:** 2026-12-18
+- **Summary:** Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottlen...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.31328v1)
+
+---
