@@ -1198,3 +1198,23 @@
 - **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.31328v1)
 
 ---
+
+
+### 🤖 Robotics & AI Digest - Updated at 02:50 PM IST (2026-12-22)
+
+#### 1. Atlas: Persistent Spatial Memory for Map-Grounded World Generation
+- **Published Date:** 2026-12-21
+- **Summary:** Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to ...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.35528v1)
+
+#### 2. StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache
+- **Published Date:** 2026-12-21
+- **Summary:** Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading ...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.35527v1)
+
+#### 3. OmegaLoop: Towards Scalable Deep Looping in Language Models
+- **Published Date:** 2026-12-21
+- **Summary:** Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations)...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.35519v1)
+
+---
