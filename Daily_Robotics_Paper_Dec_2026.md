@@ -1238,3 +1238,23 @@
 - **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.35519v1)
 
 ---
+
+
+### 🤖 Robotics & AI Digest - Updated at 02:27 PM IST (2026-12-23)
+
+#### 1. Ordered Action Transport for Generative Robot Policies
+- **Published Date:** 2026-12-22
+- **Summary:** Generative robot policies, including vision-language-action models (VLAs) and world-action models (WAMs), generate an action chunk by jointly refining a sequence of action tokens, one per future actio...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.37738v1)
+
+#### 2. Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction
+- **Published Date:** 2026-12-22
+- **Summary:** Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and contin...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.37736v1)
+
+#### 3. Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies
+- **Published Date:** 2026-12-22
+- **Summary:** Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupati...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.37735v1)
+
+---
