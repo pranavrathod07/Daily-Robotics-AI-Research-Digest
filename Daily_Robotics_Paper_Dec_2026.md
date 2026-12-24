@@ -1298,3 +1298,23 @@
 - **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.37735v1)
 
 ---
+
+
+### 🤖 Robotics & AI Digest - Updated at 02:37 PM IST (2026-12-24)
+
+#### 1. Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work
+- **Published Date:** 2026-12-23
+- **Summary:** Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, bu...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.39769v1)
+
+#### 2. MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula
+- **Published Date:** 2026-12-23
+- **Summary:** We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers ...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.39768v1)
+
+#### 3. Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict
+- **Published Date:** 2026-12-23
+- **Summary:** Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables em...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.39754v1)
+
+---
