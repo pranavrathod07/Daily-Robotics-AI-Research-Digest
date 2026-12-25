@@ -1358,3 +1358,23 @@
 - **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.39754v1)
 
 ---
+
+
+### 🤖 Robotics & AI Digest - Updated at 02:48 PM IST (2026-12-25)
+
+#### 1. WorldShop: Training-Free Scene Editing for Interactive World Models
+- **Published Date:** 2026-12-24
+- **Summary:** Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to con...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.41455v1)
+
+#### 2. WAM Beats VLA on Most Tasks in a Controlled Comparison
+- **Published Date:** 2026-12-24
+- **Summary:** Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.41454v1)
+
+#### 3. Motion World Models for Robot Control
+- **Published Date:** 2026-12-24
+- **Summary:** We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditi...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.41448v1)
+
+---
