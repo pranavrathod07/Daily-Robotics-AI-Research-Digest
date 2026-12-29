@@ -1618,3 +1618,23 @@
 - **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.45385v1)
 
 ---
+
+
+### 🤖 Robotics & AI Digest - Updated at 02:56 AM IST (2026-12-30)
+
+#### 1. Reelvolve: Recursively Self-Evolving Code-Video Agents
+- **Published Date:** 2026-12-28
+- **Summary:** Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of un...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.45391v1)
+
+#### 2. Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation
+- **Published Date:** 2026-12-28
+- **Summary:** Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies th...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.45387v1)
+
+#### 3. LexA: Scaling Language Model Adaptation Beyond GPU Memory
+- **Published Date:** 2026-12-28
+- **Summary:** Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical ad...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.45385v1)
+
+---
