@@ -1638,3 +1638,23 @@
 - **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.45385v1)
 
 ---
+
+
+### 🤖 Robotics & AI Digest - Updated at 03:11 PM IST (2026-12-30)
+
+#### 1. Bridging Perceptual and Analytic Dynamics via Function Alignment
+- **Published Date:** 2026-12-29
+- **Summary:** Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predi...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.47187v1)
+
+#### 2. Revealing Structure in Movement Variability: A Multi-Domain Analysis of Human Upper-Limb 3D Transport Trajectories
+- **Published Date:** 2026-12-29
+- **Summary:** Human movement variability is often treated as noise, yet it reflects structured and intrinsic properties of motor control. This study investigates the structure of variability in 3D hand trajectories...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.47174v1)
+
+#### 3. Selection Regret: Validating Automatic Evaluators for Robot Policies
+- **Published Date:** 2026-12-29
+- **Summary:** Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the e...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.47170v1)
+
+---
