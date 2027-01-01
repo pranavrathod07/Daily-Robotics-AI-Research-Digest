@@ -38,3 +38,23 @@
 - **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.51172v1)
 
 ---
+
+
+### 🤖 Robotics & AI Digest - Updated at 10:22 PM IST (2027-01-01)
+
+#### 1. DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models
+- **Published Date:** 2026-12-31
+- **Summary:** We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for genera...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.51192v1)
+
+#### 2. Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior
+- **Published Date:** 2026-12-31
+- **Summary:** Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whet...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.51184v1)
+
+#### 3. Cross-solver multibody modelling and verification with language-model agents
+- **Published Date:** 2026-12-31
+- **Summary:** Multibody dynamics models are routinely exchanged across maximal-coordinate differential-algebraic engines, minimal-coordinate recursive formulations, and symbolic network tools whose reference frames...
+- **Paper Link:** [Read on ArXiv](http://arxiv.org/abs/2612.51172v1)
+
+---
